@@ -27,4 +27,5 @@ Actively being documented. The manual writeup is in progress; the shell script f
 
 ---
 
-## License -  [LICENSE](./LICENSE)
+Copyright © 2026 Usman Olanrewaju. All rights reserved. Licensed under the [MIT License](./LICENSE).
+
