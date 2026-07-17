@@ -11,7 +11,8 @@ This repo documents the process of enabling suspend-to-disk (hibernation) on Fed
 | File | Description | Status |
 |---|---|---|
 | [`Manual_Enable_Hibernation.md`](./Manual_Enable_Hibernation.md) | Step-by-step manual walkthrough of the hibernation setup process | 🚧 In progress |
-| `enable-hibernation.sh` *(planned)* | Automation script to apply the setup end-to-end | ⏳ Not started |
+| `Enable-Hibernation.sh`  | Automation script to apply the setup end-to-end | ⏳ Not started |
+
 
 ## What's Covered
 
@@ -26,6 +27,4 @@ Actively being documented. The manual writeup is in progress; the shell script f
 
 ---
 
-## License
-
-MIT — see [LICENSE](./LICENSE)
+## License -  [LICENSE](./LICENSE)
