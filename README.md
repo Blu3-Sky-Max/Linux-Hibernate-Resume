@@ -10,7 +10,7 @@ This repo documents the process of enabling suspend-to-disk (hibernation) on Fed
 
 | File | Description | Status |
 |---|---|---|
-| [`Manual_Enable_Hibernation.md`](./Manual_Enable_Hibernation.md) | Step-by-step manual walkthrough of the hibernation setup process | 🚧 In progress |
+| [Manual-Enable-Hibernation.md](./Manual-Enable-Hibernation.md) | Step-by-step manual walkthrough of the hibernation setup process, including swap partitioning, GRUB resume configuration, and a documented AMD GPU resume limitation | ✅ Completed |
 | `Enable-Hibernation.sh`  | Automation script to apply the setup end-to-end | ⏳ Not started |
 
 
